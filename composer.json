@@ -1,0 +1,17 @@
+{
+    "name": "hk19810/php-composer-sca-test",
+    "description": "Test project with known vulnerable Composer packages, for SCA scanning and fixing.",
+    "type": "project",
+    "license": "MIT",
+    "require": {
+        "php": ">=8.1",
+        "guzzlehttp/guzzle": "^7.4",
+        "twig/twig": "^3.4",
+        "firebase/php-jwt": "^5.5"
+    },
+    "autoload": {
+        "psr-4": {
+            "App\\": "src/"
+        }
+    }
+}
