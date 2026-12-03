@@ -1,6 +1,6 @@
 {
-    "name": "hk19810/php-composer-sca-test",
-    "description": "Test project with known vulnerable Composer packages, for SCA scanning and fixing.",
+    "name": "hk19810/greeting-service",
+    "description": "Small service that renders greetings, signs tokens and checks endpoints.",
     "type": "project",
     "license": "MIT",
     "require": {
